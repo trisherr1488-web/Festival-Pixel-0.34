@@ -1,0 +1,6 @@
+{
+  "appId": "com.festivalpixel.game",
+  "appName": "Festival Pixel",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
